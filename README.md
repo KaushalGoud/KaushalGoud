@@ -22,10 +22,7 @@ Always learning. Always building. Always contributing.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-<h2 align="center">🛠️ Tech Stack</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,js,ts,py,react,nodejs,docker&perline=10" alt="skills" />
-</p>
+
 
 <h2 align="center">📊 GitHub Stats</h2>
 <p align="center">
