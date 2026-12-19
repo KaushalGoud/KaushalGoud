@@ -13,7 +13,7 @@ I enjoy exploring codebases, learning from the developer community, and contribu
 Always learning. Always building. Always contributing.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/KaushalGoud/KaushalGoud/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
