@@ -37,14 +37,6 @@ Always learning. Always building. Always contributing.
   <img src="https://streak-stats.demolab.com?user=KaushalGoud&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KaushalGoud&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph" />
-</p>
 
-<h2 align="center">🐍 Contribution Snake</h2>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KaushalGoud/KaushalGoud/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer" width="100%" alt="footer" />
