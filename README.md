@@ -1,0 +1,56 @@
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Kaushal%20Goud&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&stroke=36BCF7&strokeWidth=2" width="100%" alt="header" />
+
+<h1 align="center">👋 Hi, I'm Kaushal Goud</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&repeat=true&width=700&lines=Always+learning.;Always+building.;Always+contributing." alt="Typing animation" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KaushalGoud&label=Profile%20Views&color=36BCF7&style=for-the-badge" alt="views" />
+  <img src="https://img.shields.io/github/followers/KaushalGoud?style=for-the-badge&logo=github&color=302b63" alt="followers" />
+  <img src="https://img.shields.io/github/stars/KaushalGoud?style=for-the-badge&logo=github&color=24243e" alt="stars" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- About -->
+<h2 align="center">🚀 About Me</h2>
+
+<p align="center">
+  I'm a developer passionate about open source, problem-solving, and building software that makes a difference.
+</p>
+
+<p align="center">
+  I enjoy exploring codebases, learning from the developer community, and contributing to projects that solve real-world problems. I believe in continuous learning, collaboration, and giving back to the open-source ecosystem.
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- Stats -->
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KaushalGoud&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaushalGoud&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KaushalGoud&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- Mochi -->
+<h2 align="center">🐾 Meet Mochi</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
+  </picture>
+</p>
+
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer" width="100%" alt="footer" />
