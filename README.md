@@ -42,15 +42,3 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-<!-- Mochi -->
-<h2 align="center">🐾 Meet Mochi</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
-    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
-  </picture>
-</p>
-
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer" width="100%" alt="footer" />
